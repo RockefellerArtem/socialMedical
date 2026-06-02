@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "socialMedical", "socialMedical\socialMedical.csproj", "{CC574D8E-237C-424F-969B-13A2483A3423}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC574D8E-237C-424F-969B-13A2483A3423}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC574D8E-237C-424F-969B-13A2483A3423}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC574D8E-237C-424F-969B-13A2483A3423}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC574D8E-237C-424F-969B-13A2483A3423}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

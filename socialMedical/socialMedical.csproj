@@ -1,0 +1,60 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.7" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Update="FormWardEdit.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="UcWards.cs">
+        <SubType>UserControl</SubType>
+      </Compile>
+      <Compile Update="FormDepartmentEdit.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="UcDepartments.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="FormStaffEdit.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="UcStaff.cs">
+        <SubType>UserControl</SubType>
+      </Compile>
+      <Compile Update="FormLogin.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="FormRehabEdit.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="UcRehab.cs">
+        <SubType>UserControl</SubType>
+      </Compile>
+      <Compile Update="FormHealthLogEdit.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="UcHealthLog.cs">
+        <SubType>UserControl</SubType>
+      </Compile>
+      <Compile Update="FormTherapyEdit.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="UcTherapy.cs">
+        <SubType>UserControl</SubType>
+      </Compile>
+      <Compile Update="FormWardHistory.cs">
+        <SubType>Form</SubType>
+      </Compile>
+    </ItemGroup>
+
+</Project>
